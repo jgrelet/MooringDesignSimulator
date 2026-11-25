@@ -15,6 +15,8 @@ Versions follow the project Git tags.
 
 ### Fixed
 
+- Preserve the clamp-distance reference selected in Design when generating report and Deployment Sheet diagrams, including changes to the sheet column layout.
+
 - Use consistent text across the A4 report diagram and fill the available page height before continuing the mooring plan.
 
 - Remember the last PDF export folder across sessions and scale short Deployment Sheet component images to fit their text rows.
