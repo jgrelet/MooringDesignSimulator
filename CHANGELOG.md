@@ -13,6 +13,10 @@ Versions follow the project Git tags.
 
 - Choose the cable end for clamp distances in Design, labeled FT or FB. Report and Deployment Sheet diagrams spell out the reference.
 
+### Changed
+
+- Store generated Excel library SQLite caches in local application storage instead of beside the source workbooks, keeping caches separate by source path and format.
+
 ### Fixed
 
 - Preserve the clamp-distance reference selected in Design when generating report and Deployment Sheet diagrams, including changes to the sheet column layout.
