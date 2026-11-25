@@ -7,6 +7,8 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+## [v2.1.0-RC19] - 2026-11-25
+
 ### Added
 
 - Customize and remember the A3 Deployment Sheet diagram font, size, and style. Print depths in the same dark style as component labels and omit design locks and scientific target annotations.
@@ -15,9 +17,21 @@ Versions follow the project Git tags.
 
 ### Changed
 
+- Continue legacy V1 imports when catalogue components are missing or ambiguous, listing skipped original segments after loading and omitting clamped instruments whose support could not be imported.
+
+- Use the bundled XLSX library by default while retaining XLS support, and open shipped demo projects through portable library references without depending on old local caches.
+
 - Store generated Excel library SQLite caches in local application storage instead of beside the source workbooks, keeping caches separate by source path and format.
 
+- Show the full path to the active library in the library panel and identify the workbook in the Open Excel library and Reload current library tooltips.
+
+- Remember the last library workbook successfully selected with Load new library as the startup default.
+
+- Omit numerical solver convergence diagnostics from the PDF report Summary; retain physical deployment and recovery results.
+
 ### Fixed
+
+- Import legacy V1 moorings containing the historical "1 Rain train" anchor using the current "Rain train" catalogue entry, and preserve the original V1 name on export.
 
 - Preserve the clamp-distance reference selected in Design when generating report and Deployment Sheet diagrams, including changes to the sheet column layout.
 
@@ -34,15 +48,6 @@ Versions follow the project Git tags.
 - Include elastic cable elongation in Design report calculations, matching simulation physics while retaining the nominal Design diagram.
 
 - Warn when inserting an anchor with an undefined or zero dry mass, while leaving it available for editing.
-
-### Changed
-
-- Show the full path to the active library in the library panel and identify the workbook in the Open Excel library and Reload current library tooltips.
-
-- Remember the last library workbook successfully selected with Load new library as the startup default.
-
-- Omit numerical solver convergence diagnostics from the PDF report Summary; retain physical deployment and recovery results.
-
 
 ## [v2.1.0-RC18] - 2026-11-15
 
