@@ -7,6 +7,22 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+### Added
+
+- Export the current simulation scenario to the PDF report and A3 Deployment Sheet, with the scenario and elongation identified in both documents.
+
+- Open the current log in a separate MDS window positioned at the last line.
+
+- Open a live MDS console with Ctrl+Shift+L, including in windowed builds.
+
+### Fixed
+
+- List Ctrl+Shift+L for the MDS console in Help > Keyboard shortcuts.
+
+- Save SQLite moorings with a single .mooring.sqlite3 extension, including when saving older .sqlite3 projects.
+
+- Show the opened file in the status bar, including the original V1 file before saving, and suggest the V1 filename without its extension on first save.
+
 ## [v2.1.0-RC19] - 2026-11-25
 
 ### Added
