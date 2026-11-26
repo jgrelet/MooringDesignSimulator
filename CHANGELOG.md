@@ -7,6 +7,8 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+## [v2.1.0-RC20] - 2026-11-26
+
 ### Added
 
 - Export the current simulation scenario to the PDF report and A3 Deployment Sheet, with the scenario and elongation identified in both documents.
