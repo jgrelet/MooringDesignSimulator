@@ -11,6 +11,14 @@ Versions follow the project Git tags.
 
 - Install complete portable updates on Linux amd64 and arm64 with the same library choices, confirmation and recovery workflow as Windows.
 
+### Changed
+
+- Rename the displayed Testers update channel to Preview while preserving existing update preferences and signed packages.
+
+### Fixed
+
+- Keep the normal cursor during automatic background update checks and defer the post-update changelog prompt until the check finishes.
+
 ## [v2.1.0-RC22] - 2026-11-27
 
 ### Added
