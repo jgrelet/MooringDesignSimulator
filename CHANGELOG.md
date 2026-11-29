@@ -7,9 +7,49 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+### Added
+
+- Install complete portable updates on Linux amd64 and arm64 with the same library choices, confirmation and recovery workflow as Windows.
+
+## [v2.1.0-RC22] - 2026-11-27
+
+### Added
+
+- Open the live MDS console from Help > View Console with Ctrl+Shift+L.
+- Read release notes in the Help > Changelogs Markdown window, with an offer to open it after an automatic update.
+
+### Changed
+
+- Check for updates from Help when running the Windows application from source. Install updates through the compiled application.
+
+- Protect imported Google Drive API keys with Windows DPAPI and migrate existing plaintext or file-based settings automatically.
+
+- Download new Windows distributions from the MDS Google Drive folder.
+
+### Included fixes
+
+- Use built-in Stable and Testers update channels without entering URLs or key files on a fresh installation.
+- Authenticate official update packages with an embedded public key and keep Google Drive API credentials on the update service instead of user installations.
+- Identify the update channel and source in checks, results and errors, distinguish installed versions from accepted updates, and close completed progress windows before the result.
+- Keep Windows updates responsive with download totals and preparation, installation and restart progress.
+- Remove completed or cancelled update workspaces and obsolete external VERSION markers while preserving failed-update recovery files.
+- Explain normal updates before first-time credentials in the installation guide and wrap its lines at 80 characters.
+
+## [v2.1.0-RC21] - 2026-11-27
+
+### Added
+
+- Install signed ZIP updates with the bundled library and images. When the library differs, choose Replace, Create a copy or Keep current library. Restore replaced files if installation or startup fails.
+
+### Changed
+
+- Start Google Drive update setup from Check for Updates on first use.
+
 ## [v2.1.0-RC20] - 2026-11-26
 
 ### Added
+
+- Install signed portable Windows updates from a shared Google Drive folder through the normal project-saving prompts.
 
 - Export the current simulation scenario to the PDF report and A3 Deployment Sheet, with the scenario and elongation identified in both documents.
 

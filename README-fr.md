@@ -17,7 +17,9 @@ Mooring Design Simulator est issu du travail d’Arnaud Le Fur, alors élève in
 
 MDS inclut désormais un moteur numérique Rust optionnel construit à partir de `mds-core`, le crate de solveur commun destiné aux applications Python et Rust. Dans l’application Python, l’activer dans **Global configuration** en sélectionnant le moteur **Rust** ; Python reste le choix par défaut. **Help > About** identifie le moteur sélectionné et sa construction native.
 
-[Télécharger depuis GitHub](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC18) · [Dossier OneDrive](https://1drv.ms/f/c/be92ea594b94cdce/IgAfXMAZMKe4RaSl96BxX8dJAfWHU9u-r8ky-FK3yJPCdiw?e=hUyrJx) · [Documentation française](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home-fr) · [English documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home) · [Historique des versions](CHANGELOG.md)
+La candidate **2.1.0-RC22** est disponible en téléchargement manuel. Son client Windows de transition intègre les canaux de mise à jour, les paquets complets signés avec les choix de librairie, une console dans Help et un lecteur Markdown des nouveautés. Le canal automatique **Stable** utilise les versions finales GitHub ; **Testers** utilise le service Google Drive MDS. Un paquet RC23 distinct reste sur Testers pour les essais de mise à jour.
+
+[Télécharger depuis GitHub](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC22) · [Dossier Google Drive](https://drive.google.com/drive/folders/1sHDrq_eoT6s5SJP03hzDAy8EkFaeUe5Z?usp=sharing) · [Documentation française](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home-fr) · [English documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home) · [Historique des versions](CHANGELOG.md)
 
 ## Fonctionnalités
 
@@ -41,11 +43,11 @@ MDS inclut désormais un moteur numérique Rust optionnel construit à partir de
 
 ## Démarrer
 
-1. Télécharger l’archive d’installation depuis [GitHub](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC18), correspondant au système et au processeur : `mooringDesignSimulator-windows-amd64.zip`, `mooringDesignSimulator-linux-amd64.tar.gz` ou `mooringDesignSimulator-linux-arm64.tar.gz`. Extraire entièrement l’archive. Les paquets macOS sont construits sur demande et ne sont pas inclus dans cette publication RC18.
+1. Pour la candidate Windows, télécharger [mooringDesignSimulator-windows-amd64.zip](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC22/mooringDesignSimulator-windows-amd64.zip) et extraire entièrement l’archive. Les paquets Linux amd64 et arm64 restent disponibles dans [RC18](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC18) ; RC22 contient uniquement les fichiers Windows. Les paquets macOS ne sont pas inclus.
 2. Conserver l’application avec les dossiers `library/` et `examples/` fournis.
 3. Ouvrir un exemple, adapter sa conception et lancer la simulation.
 
-Pour une installation Windows existante, télécharger [mooringDesignSimulator.exe](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC18/mooringDesignSimulator.exe) et remplacer l’exécutable dans le dossier installé, en conservant sa librairie et ses ressources. Vérifier les téléchargements avec [SHA256SUMS-2.1.0-RC18.txt](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC18/SHA256SUMS-2.1.0-RC18.txt).
+Pour une installation Windows existante, télécharger [mooringDesignSimulator.exe](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC22/mooringDesignSimulator.exe) et remplacer l’exécutable dans le dossier installé, en conservant sa librairie et ses ressources. Vérifier les téléchargements avec [SHA256SUMS-2.1.0-RC22.txt](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC22/SHA256SUMS-2.1.0-RC22.txt).
 
 **Mise à jour sous Windows :** si une installation précédente contient déjà les dossiers `library/` et `examples/`, il suffit de télécharger `mooringDesignSimulator.exe` et de remplacer l’exécutable existant dans ce dossier d’installation. Télécharger l’archive complète pour obtenir également les dernières versions de la bibliothèque et des exemples fournis.
 
