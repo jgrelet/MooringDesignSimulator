@@ -7,6 +7,8 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+## [v2.1.0-RC23] - 2026-11-30
+
 ### Added
 
 - Install complete portable updates on Linux amd64 and arm64 with the same library choices, confirmation and recovery workflow as Windows.
