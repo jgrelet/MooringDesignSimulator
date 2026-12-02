@@ -7,6 +7,10 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+### Added
+
+- Document component image creation, PNG transparency, connection-axis alignment and checks with the standalone library viewer.
+
 ## [v2.1.0-RC23] - 2026-11-30
 
 ### Added
