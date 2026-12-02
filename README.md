@@ -23,9 +23,9 @@ This version is still undergoing validation; the user interface (UI) is modeled 
 
 Simply copy the binary to the same folder as Python v2, and it will use the same library and example files.
 
-The **2.1.0-RC22** release candidate is available as a manual download. Its Windows transition client includes built-in update channels, signed complete packages with library choices, a Help console and a Markdown changelog viewer. Automatic **Stable** updates use final GitHub releases; **Testers** uses the MDS Google Drive service. A separate RC23 test package remains on Testers for update validation.
+The **2.1.0-RC23** release candidate is available for Windows amd64 and Linux amd64/arm64. The update channel is now named **Preview**, and automatic startup checks keep the normal cursor. Linux portable updates include the same library choices and recovery workflow as Windows; native Linux update qualification remains pending. **Stable** receives final GitHub releases; **Preview** uses the MDS Google Drive service.
 
-[Download from GitHub](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC22) · [Google Drive folder](https://drive.google.com/drive/folders/1sHDrq_eoT6s5SJP03hzDAy8EkFaeUe5Z?usp=sharing) · [User documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home) · [French documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home-fr) · [Version history](CHANGELOG.md)
+[Download from GitHub](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC23) · [Google Drive folder](https://drive.google.com/drive/folders/1sHDrq_eoT6s5SJP03hzDAy8EkFaeUe5Z?usp=sharing) · [User documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home) · [French documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home-fr) · [Version history](CHANGELOG.md)
 
 ## Features
 
@@ -49,11 +49,11 @@ The **2.1.0-RC22** release candidate is available as a manual download. Its Wind
 
 ## Getting started
 
-1. For the Windows candidate, download [mooringDesignSimulator-windows-amd64.zip](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC22/mooringDesignSimulator-windows-amd64.zip) and extract it completely. Linux amd64 and arm64 packages remain available in [RC18](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC18); RC22 contains Windows assets only. macOS packages are not included.
+1. Download and fully extract the package for your system: [Windows amd64](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC23/mooringDesignSimulator-windows-amd64.zip), [Linux amd64](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC23/mooringDesignSimulator-linux-amd64.tar.gz) or [Linux arm64](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC23/mooringDesignSimulator-linux-arm64.tar.gz). macOS packages are not included.
 2. Keep the application with the supplied `library/` and `examples/` folders.
 3. Open an example, adapt its design and run the simulation.
 
-For an existing Windows installation, download [mooringDesignSimulator.exe](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC22/mooringDesignSimulator.exe) and replace the executable in the installation folder; keep its library and resources. Verify downloads with [SHA256SUMS-2.1.0-RC22.txt](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC22/SHA256SUMS-2.1.0-RC22.txt).
+For an existing Windows installation, download [mooringDesignSimulator.exe](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC23/mooringDesignSimulator.exe) and replace the executable in the installation folder; keep its library and resources. Verify downloads with [SHA256SUMS-2.1.0-RC23.txt](https://github.com/jgrelet/MooringDesignSimulator/releases/download/v2.1.0-RC23/SHA256SUMS-2.1.0-RC23.txt).
 
 **Updating on Windows:** if a previous installation already contains the `library/` and `examples/` folders, you can download only `mooringDesignSimulator.exe` and replace the existing executable in that installation folder. Download the full archive if you also want the latest supplied library and examples.
 
