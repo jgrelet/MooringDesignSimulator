@@ -7,7 +7,13 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+### Fixed
+
+- Populate the Advanced summary anchor load resultant and components when using the Rust simulation engine.
+
 ### Added
+
+- Show a compact Standard simulation summary by default, with Advanced mode shared across all current scenarios, complete diagnostics and anchor load components in newtons; split PDF summaries into Standard and complementary Advanced blocks without duplicate results.
 
 - Document component image creation, PNG transparency, connection-axis alignment and checks with the standalone library viewer.
 
