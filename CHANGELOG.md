@@ -7,6 +7,8 @@ Versions follow the project Git tags.
 
 ## [Unreleased]
 
+## [v2.1.0-RC24] - 2026-12-15
+
 ### Fixed
 
 - Populate the Advanced summary anchor load resultant and components when using the Rust simulation engine.
