@@ -23,7 +23,7 @@ This version is still undergoing validation; the user interface (UI) is modeled 
 
 Simply copy the binary to the same folder as Python v2, and it will use the same library and example files.
 
-The **2.1.0-RC23** release candidate is available for Windows amd64 and Linux amd64/arm64. The update channel is now named **Preview**, and automatic startup checks keep the normal cursor. Linux portable updates include the same library choices and recovery workflow as Windows; native Linux update qualification remains pending. **Stable** receives final GitHub releases; **Preview** uses the MDS Google Drive service.
+The **2.1.0-RC24** release candidate is available for **Windows amd64 on Preview**, through the MDS Google Drive service. It adds a compact Standard simulation summary, shared Advanced mode across current scenarios, complementary PDF summaries without duplicate results, and corrected anchor load components with the Rust engine. GitHub downloads remain at **RC23** for Windows amd64 and Linux amd64/arm64; RC24 GitHub and Linux packages are deferred until January. **Stable** receives final GitHub releases.
 
 [Download from GitHub](https://github.com/jgrelet/MooringDesignSimulator/releases/tag/v2.1.0-RC23) · [Google Drive folder](https://drive.google.com/drive/folders/1sHDrq_eoT6s5SJP03hzDAy8EkFaeUe5Z?usp=sharing) · [User documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home) · [French documentation](https://github.com/jgrelet/MooringDesignSimulator/wiki/Home-fr) · [Version history](CHANGELOG.md)
 
